@@ -10,7 +10,7 @@ There are three distinct types of mathematical notation: [infix](https://wikiped
 # Why not always use infix notation? 
 Infix notation has a major flaw when you are looking to create a calculator, order of operations and parentheses. When you write an equation such as `(3 + 2) * 3` the computer has to recognize the fact any data inside the parentheses must be evaluated before the rest of the expression. In this specific example order of operations dictates that we add `3` and `2` before we multiply by `3`. 
 
-This can be a very error prone and tedious task and this is where postfix or prefix help us. In postfix and prefix the data given to us has already been converted into a format that we do not have to worry about order of operations and parentheses. Let us look at our example below.
+Parsing the expression correctly is very error prone and this is where postfix or prefix help us. In postfix and prefix the data given to us has already been converted into a notation that we do not have to worry about order of operations and parentheses. Let us look at our example below.
 
 | Type | Notation |
 |-|-|
