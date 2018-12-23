@@ -1,7 +1,5 @@
-Welcome to the AbMath wiki!
-
-# Types of Notation
-There are three distinct types of mathematical notation: infix, prefix, and postfix (aka Reverse Polish Notation). 
+# Types of notation
+There are three distinct types of mathematical notation: [infix](https://wikipedia.org/wiki/Infix_notation), [prefix](https://wikipedia.org/wiki/Polish_notation), and [postfix](https://wikipedia.org/wiki/Reverse_Polish_notation). 
 
 | Type | Notation |
 |-|-|
@@ -20,14 +18,19 @@ This can be a very error prone and tedious task and this is where postfix or pre
 | Prefix | `* + 3 2 3` |
 | Postfix | `3 2 + 3 *` |
 
+# How do we convert from infix to postfix ?
+[Edsger W. Dijkstra](https://wikipedia.org/wiki/Edsger_W._Dijkstra) created the [shunting yard algorithm](https://wikipedia.org/wiki/Shunting-yard_algorithm) that converts infix to postfix or prefix notation. Using this algorithm alongside some custom rules, we have the basis of a semi-modern calculator.
+  
 # Resources 
-... Wikipedia Article on Infix
+[Infix on Wikipedia](https://wikipedia.org/wiki/Infix_notation)
 
-... Wikipedia Article on Prefix
+[Prefix on Wikipedia](https://wikipedia.org/wiki/Polish_notation)
 
-... Wikipedia Article on Postfix
+[Postfix on Wikipedia](https://wikipedia.org/wiki/Reverse_Polish_notation)
 
-... Wikipedia Article on Shunting Yard Algorithm 
+[Edsger W. Dijkstra on Wikipedia](https://wikipedia.org/wiki/Edsger_W._Dijkstra) 
+
+[Shunting Yard Algorithm on Wikipedia](https://wikipedia.org/wiki/Shunting-yard_algorithm)
 
 
 
