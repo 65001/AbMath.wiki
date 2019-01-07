@@ -35,22 +35,22 @@ from the symbols on the left to the symbols on the right.
 # Operators 
 | Operator | Associativity | Weight | Arguments |
 |----------|---------------|--------|-----------|
-| ^  | Right | 4 | 2 |
-| E  | Right | 4 | 2 |
-| !  | Left  | 4 | 1 |
-| %  | Left  | 3 | 2 |
-| /  | Left  | 3 | 2 |
-| *  | Left  | 3 | 2 |
-| +  | Left  | 2 | 2 |
-| ++ | Left  | 2 | 1 |
-| −  | Left  | 2 | 2 | 
-| -  | Left  | 2 | 2 |
-| >  | Left  | 1 | 2 |
-| <  | Left  | 1 | 2 |
-| =  | Left  | 1 | 2 |
-| == | Left  | 1 | 2 |
-| >= | Left  | 1 | 2 |
-| <= | Left  | 1 | 2 |
+| ^  | Right | 5 | 2 |
+| E  | Right | 5 | 2 |
+| !  | Left  | 5 | 1 |
+| %  | Left  | 4 | 2 |
+| /  | Left  | 4 | 2 |
+| *  | Left  | 4 | 2 |
+| +  | Left  | 3 | 2 |
+| ++ | Left  | 3 | 1 |
+| −  | Left  | 3 | 2 | 
+| -  | Left  | 3 | 2 |
+| >  | Left  | 2 | 2 |
+| <  | Left  | 2 | 2 |
+| =  | Left  | 2 | 2 |
+| == | Left  | 2 | 2 |
+| >= | Left  | 2 | 2 |
+| <= | Left  | 2 | 2 |
 | != | Left  | 1 | 2 |
 | && | Left  | 1 | 2 |
 | \|\|| Left | 1 | 2 |
